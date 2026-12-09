@@ -4617,5 +4617,17 @@
     "lng": 23.1188588,
     "display_name": "Salaperaugis, Liubavo seniūnija, Kalvarijos savivaldybė, Marijampolės apskritis, 69286, Lietuva",
     "review": true
+  },
+  "1-lazdijai-lazdijų-nekrūnų": {
+    "lat": 54.227133,
+    "lng": 23.5279333,
+    "display_name": "Nekrūnai, Lazdijų seniūnija, Lazdijų rajono savivaldybė, Alytaus apskritis, 67104, Lietuva",
+    "review": true
+  },
+  "1-pikelių-raseiniai-raseinių": {
+    "lat": 55.3268074,
+    "lng": 23.8749043,
+    "display_name": "Pikeliai, Kėdainių miesto seniūnija, Kėdainių rajono savivaldybė, Kauno apskritis, 57105, Lietuva",
+    "review": true
   }
 }

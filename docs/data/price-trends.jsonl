@@ -168,3 +168,4 @@
 {"date": "2026-12-04", "petrol95": {"min": 1.549, "avg": 1.664, "median": 1.659, "max": 1.879}, "diesel": {"min": 1.99, "avg": 2.11, "median": 2.109, "max": 2.25}, "lpg": {"min": 0.94, "avg": 1.049, "median": 1.049, "max": 1.139}}
 {"date": "2026-12-07", "petrol95": {"min": 1.549, "avg": 1.649, "median": 1.64, "max": 1.879}, "diesel": {"min": 1.989, "avg": 2.1, "median": 2.089, "max": 2.25}, "lpg": {"min": 0.94, "avg": 1.049, "median": 1.049, "max": 1.14}}
 {"date": "2026-12-08", "petrol95": {"min": 1.549, "avg": 1.685, "median": 1.689, "max": 1.879}, "diesel": {"min": 1.99, "avg": 2.13, "median": 2.129, "max": 2.25}, "lpg": {"min": 0.94, "avg": 1.048, "median": 1.049, "max": 1.14}}
+{"date": "2026-12-09", "petrol95": {"min": 1.549, "avg": 1.659, "median": 1.659, "max": 1.879}, "diesel": {"min": 1.95, "avg": 2.093, "median": 2.099, "max": 2.25}, "lpg": {"min": 0.94, "avg": 1.039, "median": 1.04, "max": 1.14}}
