@@ -4629,5 +4629,11 @@
     "lng": 23.8749043,
     "display_name": "Pikeliai, Kėdainių miesto seniūnija, Kėdainių rajono savivaldybė, Kauno apskritis, 57105, Lietuva",
     "review": true
+  },
+  "132-kaunas-kauno-veiverių": {
+    "lat": 54.8779682,
+    "lng": 23.8904064,
+    "display_name": "Lietuvos aviacijos muziejus, 132, Veiverių g., Birutė I, Aleksoto seniūnija, Kaunas, Kauno miesto savivaldybė, Kauno apskritis, 46337, Lietuva",
+    "review": false
   }
 }
